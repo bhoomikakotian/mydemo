@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ladyqueen</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #caf3ff;
+            background-size: 400% 400%;
+            animation: gradientShift 10s ease infinite;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        header {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            animation: slideDown 1s ease-out;
+        }
+
+        @keyframes slideDown {
+            from { transform: translateY(-100%); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .logo {
+            font-size: 4em;
+            color: darkblue;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        nav {
+            margin-top: 20px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        nav li {
+            display: inline;
+            margin: 0 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            transition: color 0.3s, transform 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff1493;
+            transform: scale(1.2);
+        }
+
+        .hero {
+            text-align: center;
+            padding: 10px 20px;
+            background: #caf3ff ;
+            background-size: cover;
+            color: darkblue;
+            animation: fadeIn 2s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .hero h1 {
+            font-size: 3em;
+            animation: bounceIn 1.5s ease-out;
+        }
+
+        @keyframes bounceIn {
+            0% { transform: scale(0.3); opacity: 0; }
+            50% { transform: scale(1.05); }
+            70% { transform: scale(0.9); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        .services {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .service-category {
+            margin-bottom: 50px;
+        }
+
+        .service-category h2 {
+            color: darkblue;
+            animation: slideInLeft 1s ease-out;
+        }
+
+        @keyframes slideInLeft {
+            from { transform: translateX(-100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+
+        .service-card {
+            display: inline-block;
+            width: 200px;
+            margin: 20px;
+            padding: 20px;
+            background:white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            animation: slideUp 1s ease-out;
+            text-align: left;
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(100px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+
+        @keyframes rotateIn {
+            from { transform: rotateY(90deg); opacity: 0; }
+            to { transform: rotateY(0); opacity: 1; }
+        }
+
+        input, select, button {
+            display: block;
+            width: 100%;
+            margin: 10px 0;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            background: #ff1493;
+            color: white;
+            border: none;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background: #ff69b4;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(100vh) rotate(0deg); }
+            100% { transform: translateY(-100px) rotate(360deg); }
+        }
+
+        @media (max-width: 768px) { 
+            .service-card { width: 100%; margin: 10px 0; }
+            nav li { display: block; margin: 10px 0; }
+            .hero h1 { font-size: 2em; }
+        }
+	.footer {
+  
+   	left: 0;
+   	bottom: 0;
+   	width: 100%;
+   	background-color: white;
+   	color: darkblue;
+   	text-align: center;
+   	height:50px;
+	font-size:20px ;
+	font-weight: bold;
+
+	}
+    </style>
+</head>
+<body>
+    <div class="particles" id="particles"></div>
+    <header>
+        <div class="logo">Lady Queen Beauty Parlour</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero" id="home">
+	<center><img src="C:\Users\LENOVO\OneDrive\Pictures\file_000000005b1071faa8d5800ffdaaa7fa (1).png" width="400" height="400"></center>
+        <h1>Welcome to Lady Queen Beauty Parlour</h1>
+        <p>Your ultimate destination for beauty and relaxation. Explore our services below!</p>
+    </section>
+
+    <section class="services" id="services">
+        <div class="service-category">
+            <h2>🌸 Hair Care Services</h2>
+            <div class="service-card">
+                <img src="C:\Users\LENOVO\OneDrive\Pictures\cut.jpg" width="200" height="150">
+                <h3>Haircuts</h3>
+	    </div>
+	    <div class="service-card">
+                <img src="C:\Users\LENOVO\OneDrive\Pictures\wh.jpg" width="200" height="150">
+                <h3>Hair wash</h3>
+	    </div>
+	    <div class="service-card">
+                <img src="C:\Users\LENOVO\OneDrive\Pictures\blow.webp" width="200" height="150">
+                <h3>blow dry</h3>
+	    </div>
+	    <div class="service-card">
+                <img src="C:\Users\LENOVO\OneDrive\Pictures\straight.webp" width="200" height="150">
+                <h3>Hair straightening and smoothning</h3>
+	    </div>
+	    <div class="service-card">
+                <img src="C:\Users\LENOVO\OneDrive\Pictures\Camera Roll\cherrycolahair3.jpg" width="200" height="150">
+                <h3>Hair coloring</h3>
+	    </div>
+	    <div class="service-card">
+                <img src="C:\Users\LENOVO\OneDrive\Pictures\curl.webp" width="200" height="150">
+                <h3>Hair curling</h3>
+	    </div>
+	    <div class="service-card">
+                <img src="C:\Users\LENOVO\OneDrive\Pictures\Camera Roll\images (4).jpeg" width="200" height="150">
+                <h3>Hair spa treatment</h3>
+	    </div>
+	    <div class="service-card">
+                <img src="C:\Users\LENOVO\OneDrive\Pictures\henna.webp" width="200" height="150">
+                <h3>Henna application</h3>
+	    </div>
+	    <div class="service-card">
+                <img src="C:\Users\LENOVO\OneDrive\Pictures\headmssg.jpg" width="200" height="150">
+                <h3>Head massage</h3>
+	    </div>
+
+        </div>
+	<div class="service-category">
+            <h2>🌼 Skin Care Services</h2>
+            <div class="service-card">
+                <img src="C:\Users\LENOVO\OneDrive\Pictures\cleanup.webp" width="200" height="150">
+                <h3>Cleanup</h3>
+	    </div>
+	    <div class="service-card">
+                <img src="C:\Users\LENOVO\OneDrive\Pictures\facial.jpg" width="200" height="150">
+                <h3>Facial service</h3>
+	    </div>
+	    <div class="service-card">
+                <img src="C:\Users\LENOVO\OneDrive\Pictures\detan.webp" width="200" height="150">
+                <h3>Bleeching & De-tan treatment</h3>
+	    </div>
+	    <div class="service-card">
+                <img src="C:\Users\LENOVO\OneDrive\Pictures\mask.jpg" width="200" height="150">
+                <h3>face mask</h3>
+	    </div>
+	    <div class="service-card">
+                <img src="C:\Users\LENOVO\OneDrive\Pictures\eyebrow.jpg" width="200" height="150">
+                <h3>Eyebrow shaping & Face threading</h3>
+	    </div>
+        </div>
+	<div class="service-category">
+            <h2>💅 Hand & Foot Care</h2>
+            <div class="service-card">
+                <img src="C:\Users\LENOVO\OneDrive\Pictures\Camera Roll\combo-scaled.jpg" width="200" height="150">
+                <h3>Manicure & Pedicure</h3>
+	    </div>
+	</div>
+	<div class="service-category">
+            <h2>💍 Bridal & Party Makeup</h2>
+            <div class="service-card">
+                <img src="C:\Users\LENOVO\OneDrive\Pictures\makeup.jpg" width="200" height="250">
+		<h3>Makeover service</h3>
+	    </div>
+	    <div class="service-card">
+                <img src="C:\Users\LENOVO\OneDrive\Pictures\y.jpg" width="200" height="250">
+                <h3>Hair styling </h3>
+	    </div>
+		<br>
+	    <div class="service-card">
+                <img src="C:\Users\LENOVO\OneDrive\Pictures\saree drap.jpg" width="200" height="300">
+                <h3>Saree drapping</h3>
+	    </div>
+        </div>
+	<div class="service-category">
+            <h2>🌺 Waxing Services</h2>
+            <div class="service-card">
+                <img src="C:\Users\LENOVO\OneDrive\Pictures\Camera Roll\images (3).jpeg" width="200" height="150">
+                <h3>Waxing service </h3>
+		<ul>
+                    <li>Underarms wax</li>
+                    <li>Full hand wax</li>
+		    <li>Full Leg wax</li>
+		    <li>Face Leg wax</li>
+                </ul>
+	    </div>
+	</div>
+	<section id="contact">
+        <h2>Contact Details</h2>
+        <div class="contact-dashboard">
+            <div class="contact-card">
+                <h3>Address</h3>
+                <p>Bhoomi Complex <br> Main Road Siddakatte<br>Ground Floor</p>
+            </div>
+            <div class="contact-card">
+                <h3>Business Hours</h3>
+                <p>Anytime Available <br>Sunday(Halfday)</p>
+            </div>
+            <div class="contact-card">
+                <h3>Follow Us</h3>
+                <p><a href="https://instagram.com/ladyqueen_beautyparlour">Instagram</a></p>
+            </div>
+        </div>
+        </section>
+
+    <div class="footer">
+  <p>Lady Queen Ladies Beauty Parlour</p>
+  </p>
+   </div>
+
+   </section>
+</body>
+</html>
